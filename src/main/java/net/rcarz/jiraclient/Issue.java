@@ -1657,7 +1657,7 @@ public class Issue extends Resource {
         }
         queryParams.put("validateQuery", "false");
 
-        return restclient.buildURI(getBaseUri() + "search", queryParams);
+        return restclient.buildURI(getBaseUri() + "search/jql", queryParams);
     }
 
     /**
